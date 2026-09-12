@@ -1,0 +1,8 @@
+**/.git
+**/.git/**
+**/.wrangler
+**/.wrangler/**
+node_modules/**
+README.md
+AGENTS.md
+wrangler.jsonc
